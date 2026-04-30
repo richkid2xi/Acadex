@@ -451,7 +451,7 @@ function App() {
                         <label>PHONE NUMBER *</label>
                         <input
                           type="tel"
-                          placeholder="+244542818334"
+                          placeholder="+233542818334"
                           value={formData.phone}
                           onChange={e => setFormData(f => ({ ...f, phone: e.target.value }))}
                           required
@@ -507,7 +507,7 @@ function App() {
                   </div>
                   <div className="contact-info-content">
                     <h4>PHONE</h4>
-                    <div className="contact-value">+244542818334</div>
+                    <div className="contact-value">+233542818334</div>
                     <div className="contact-sub">Mon–Fri, 8am–5pm GMT</div>
                   </div>
                 </div>
@@ -518,7 +518,7 @@ function App() {
                   </div>
                   <div className="contact-info-content">
                     <h4>WHATSAPP</h4>
-                    <div className="contact-value">+244542818334</div>
+                    <div className="contact-value">+233542818334</div>
                     <div className="contact-sub">Quick support via chat</div>
                   </div>
                 </div>
@@ -584,7 +584,7 @@ function App() {
               </li>
               <li>
                 <span className="material-icons-round">phone</span>
-                +244542818334
+                +233542818334
               </li>
               <li>
                 <span className="material-icons-round">email</span>
